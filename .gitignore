@@ -1,0 +1,33 @@
+# Dataset & model files (large files — don't upload to GitHub)
+*.tar
+*.zip
+*.h5
+*.pt
+*.pth
+*.pkl
+*.ckpt
+aircraft_damage_dataset_v1/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
